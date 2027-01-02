@@ -1,0 +1,1 @@
+async function e(){!("serviceWorker"in navigator)||!navigator.serviceWorker.controller||!navigator.onLine||await caches.match("/index.html",{ignoreSearch:!0})||await navigator.serviceWorker.register(`/sw.js?again=${Date.now()}`,{scope:"/"}).catch(()=>{})}export{e as keepOffline};
